@@ -1,0 +1,17 @@
+[package]
+name = "duckdb"
+description = "DuckDB analytics adapter for Growthing."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[dependencies]
+app_core = { path = "../core" }
+geoip = { path = "../geoip" }
+duckdb_rs = { package = "duckdb", version = "1" }
+sha2 = "0.10"
+sqlparser = "0.62.0"
+tempfile = "3.13.0"
+uuid.workspace = true

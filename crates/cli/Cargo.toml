@@ -1,0 +1,33 @@
+[package]
+name = "cli"
+description = "CLI entrypoint for Growthing."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+build = "build.rs"
+
+[features]
+bundle-model = []
+
+[[bin]]
+name = "growthing"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+app_core = { path = "../core" }
+duckdb = { path = "../duckdb" }
+llm = { path = "../llm" }
+server = { path = "../server" }
+sqlite = { path = "../sqlite" }
+tokio.workspace = true
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tui = { path = "../tui" }
+rusqlite.workspace = true
+serde_json.workspace = true
+uuid.workspace = true

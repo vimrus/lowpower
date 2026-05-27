@@ -1,0 +1,13 @@
+[package]
+name = "geoip"
+description = "IP geolocation via MaxMind GeoLite2 mmdb, registered as DuckDB scalar UDFs."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[dependencies]
+duckdb_rs = { package = "duckdb", version = "1", features = ["vscalar"] }
+maxminddb = "0.23"
+zstd = { version = "0.13", default-features = false }

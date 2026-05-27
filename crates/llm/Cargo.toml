@@ -1,0 +1,22 @@
+[package]
+name = "llm"
+description = "LLM adapter for Growthing (OpenAI API + local embedding)."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[dependencies]
+app_core = { path = "../core" }
+async-openai.workspace = true
+axum = { version = "0.8", features = ["macros"] }
+base64.workspace = true
+encoding_rs.workspace = true
+llama-cpp-2.workspace = true
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+which = "7"

@@ -1,0 +1,22 @@
+growthing
+app.db
+/debug
+*.gguf
+
+# Rust
+target/
+**/target/
+**/target-duckdb/
+
+# Python
+/.venv
+
+# macOS
+.DS_Store
+Icon?
+.Trashes
+*.swap
+
+# TypeScript
+web/dist/
+web/node_modules/

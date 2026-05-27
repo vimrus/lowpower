@@ -1,0 +1,18 @@
+[package]
+name = "tui"
+description = "Terminal UI entrypoint and session store bridge for Growthing."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+app_core = { path = "../core" }
+crossterm.workspace = true
+ratatui.workspace = true
+ratatui-textarea.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
